@@ -1,8 +1,8 @@
-# Hi, I'm a Cybersecurity Engineer 👋
+# Hi, I'm Suba Muthuram👋
 
 ### Senior Lead Engineer | Network Security | Firewall Security | Cloud Security
 
-I'm a Cybersecurity professional with **10+ years of experience** in Network Engineering and Security Engineering, specializing in enterprise network security, next-generation firewalls, secure access solutions, and infrastructure security.
+I'm a Cybersecurity professional with **11+ years of experience** in Network Engineering and Security Engineering, specializing in enterprise network security, next-generation firewalls, secure access solutions, and infrastructure security.
 
 My experience includes designing, implementing, troubleshooting, and maintaining security infrastructure across enterprise environments. I enjoy solving complex security challenges, exploring new technologies, and continuously improving my technical expertise.
 
@@ -111,9 +111,9 @@ My long-term goal is to become a **Security Architect**, developing expertise in
 
 I'm always interested in connecting with cybersecurity professionals, network security engineers, and cloud security enthusiasts.
 
-- **GitHub:** [Your GitHub Profile](https://github.com/)
+- **GitHub:** ([github/suba6805](https://github.com/suba6805/suba6805/edit/main/README.md))
 - **LinkedIn:** [[Suba Muthuram J](https://www.linkedin.com/in/suba-muthuram-jeevanantham-496b98162/)]
-- **Email:** [Add your professional email]
+- **Email:** [subash.m.14@gmail.com]
 
 ---
 
