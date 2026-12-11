@@ -112,7 +112,7 @@ My long-term goal is to become a **Security Architect**, developing expertise in
 I'm always interested in connecting with cybersecurity professionals, network security engineers, and cloud security enthusiasts.
 
 - **GitHub:** [Your GitHub Profile](https://github.com/)
-- **LinkedIn:** [Add your LinkedIn Profile]
+- **LinkedIn:** [[Suba Muthuram J](https://www.linkedin.com/in/suba-muthuram-jeevanantham-496b98162/)]
 - **Email:** [Add your professional email]
 
 ---
